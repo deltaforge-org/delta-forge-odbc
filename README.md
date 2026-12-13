@@ -131,8 +131,6 @@ Driver={DeltaForge ODBC Driver};Server=https://df.example.com;Uid=alice@example.
 | `ApplicationName` | User-Agent suffix surfaced in audit logs |
 | `ConnectionTimeout` (alias `LoginTimeout`) | Connect-phase budget in seconds |
 | `CommandTimeout` | Default per-statement timeout in seconds |
-| `ComputeServer` | Pin queries to a specific compute URL |
-| `ComputeNode` | Pin queries to a specific compute node by entity reference |
 | `HTTPProxy` | Forward proxy URL (with optional `ProxyUID` / `ProxyPWD`) |
 
 The parser also accepts vocabulary borrowed from other vendors so
