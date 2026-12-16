@@ -1,8 +1,12 @@
 # DeltaForge ODBC Driver
 
-ODBC driver for DeltaForge. Lets Power BI, Tableau, Excel, DBeaver, Python,
-.NET, R, and any other ODBC-aware client query DeltaForge tables directly,
-without copying data into a second relational database first.
+**Keep your reports current without copying your data into a reporting database.**
+
+DeltaForge turns incoming files into Delta tables, [automates updates](https://deltaforge.org/pipeline-workflow) and lets your team query Delta Lake and Apache Iceberg in place. Connect Excel, Tableau or Power BI to those tables and refresh reports as new data arrives.
+
+The ODBC driver works with tools your team already uses. Install it on the computer running your application or gateway, connect to DeltaForge and select the tables you need.
+
+[Get DeltaForge Community free](https://deltaforge.org/install) · [Connect a reporting tool](https://deltaforge.org/odbc)
 
 The driver registers under the canonical name **`DeltaForge ODBC Driver`**
 on every supported platform.
@@ -11,17 +15,12 @@ on every supported platform.
 - **Documentation**: https://docs.deltaforge.org/
 - **Issue tracker**: https://github.com/deltaforge-org/delta-forge-odbc/issues
 
-## Why this driver exists
+## Which driver should I choose?
 
-Most teams ship lakehouse data twice: once into Delta tables, then again
-into Azure SQL, SQL Server, or a hosted warehouse, just so their BI tool
-can render a chart at acceptable speed. The result is two storage systems
-holding the same numbers, a nightly copy job to keep them aligned, and a
-refresh window that stakeholders see as stale dashboards.
-
-The DeltaForge ODBC driver removes the second copy. BI tools point at
-DeltaForge directly. One source of truth, one governance model, no copy
-pipeline.
+Use ODBC for Excel, Tableau, DBeaver and applications that already connect
+through ODBC. For a Python workflow that writes DataFrames or a Power BI
+Desktop installation that supports ADBC, see the
+[DeltaForge ADBC driver](https://deltaforge.org/adbc).
 
 ## Supported clients
 
